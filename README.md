@@ -31,4 +31,4 @@ jupyter lab
 - Trading is margin-filtered and long-only (`short` signals are ignored in the backtest).
 - Fees, slippage, and spread are modeled in basis points.
 
-Not financial advice.
+This project is for research and educational purposes only. Not financial advice.
